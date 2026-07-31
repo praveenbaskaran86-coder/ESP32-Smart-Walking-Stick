@@ -1,0 +1,60 @@
+IoT-Based Smart Walking Stick - Wiring Connections (ESP32)
+
+ESP32 -> HC-SR04 Ultrasonic Sensor
+----------------------------------
+GPIO 5   -> TRIG
+GPIO 18  -> ECHO (Use voltage divider to reduce 5V to 3.3V)
+5V        -> VCC
+GND       -> GND
+
+ESP32 -> Water Detection Sensor
+-------------------------------
+GPIO 34  -> AO (Analog Output)
+3.3V      -> VCC
+GND       -> GND
+
+ESP32 -> GPS Module (NEO-6M)
+----------------------------
+GPIO 16 (RX2) <- TX
+GPIO 17 (TX2) -> RX
+3.3V/5V        -> VCC (module dependent)
+GND            -> GND
+
+ESP32 -> GSM Module (SIM800L) (Optional)
+----------------------------------------
+GPIO 27 (RX) <- TX
+GPIO 26 (TX) -> RX
+4.0V External Supply -> VCC
+GND                  -> GND
+
+ESP32 -> Active Buzzer
+----------------------
+GPIO 26 -> Signal
+GND     -> GND
+
+ESP32 -> Vibration Motor
+------------------------
+GPIO 27 -> NPN Transistor Base (through 1k resistor)
+Motor +  -> Battery +
+Motor -  -> Transistor Collector
+Transistor Emitter -> GND
+Place a flyback diode across the motor.
+
+ESP32 -> SOS Push Button
+------------------------
+GPIO 14 -> One terminal
+GND      -> Other terminal
+(Uses INPUT_PULLUP)
+
+Power Connections
+-----------------
+3.7V Li-ion Battery -> TP4056 Charging Module
+TP4056 Output -> Boost Converter (5V if required)
+Boost Converter -> ESP32 VIN/5V and sensors
+All GND connections must be common.
+
+Notes
+-----
+1. Use a voltage divider on the HC-SR04 ECHO pin.
+2. SIM800L requires a stable external power supply.
+3. Share a common ground between all modules.
