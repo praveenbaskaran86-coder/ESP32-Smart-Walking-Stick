@@ -2,12 +2,11 @@
 An open-source IoT smart walking stick for visually impaired users. Uses ESP32, ultrasonic and water sensors to detect obstacles and puddles, providing vibration, buzzer alerts, GPS location, and SOS notifications for safer navigation.
 # IoT-Based Smart Walking Stick for Visually Impaired People
 
-## 📌 Overview
+## Overview
 The IoT-Based Smart Walking Stick is an assistive device designed to improve the safety and independence of visually impaired individuals. The system uses an ESP32 microcontroller to detect obstacles and water puddles, providing instant alerts through a buzzer and vibration motor. It also features GPS-based live location tracking and an SOS emergency button to notify caregivers or family members during emergencies.
 
----
 
-## 🎯 Objectives
+##  Objectives
 - Assist visually impaired people in safe navigation.
 - Detect obstacles in real time.
 - Detect water puddles to prevent accidents.
@@ -15,9 +14,8 @@ The IoT-Based Smart Walking Stick is an assistive device designed to improve the
 - Share live GPS location during emergencies.
 - Improve user safety using IoT technology.
 
----
 
-## ✨ Features
+## Features
 - Obstacle Detection using Ultrasonic Sensor
 - Water Puddle Detection
 - Buzzer Alert
@@ -27,9 +25,7 @@ The IoT-Based Smart Walking Stick is an assistive device designed to improve the
 - Mobile Notifications
 - Rechargeable Battery
 
----
-
-## 🛠 Hardware Components
+##  Hardware Components
 
 | Component | Quantity |
 |-----------|----------|
@@ -46,9 +42,7 @@ The IoT-Based Smart Walking Stick is an assistive device designed to improve the
 | Voltage Regulator/Booster | 1 |
 | Walking Stick | 1 |
 
----
-
-## ⚙ Software Requirements
+##  Software Requirements
 - Arduino IDE
 - ESP32 Board Package
 - TinyGPS++ Library
@@ -56,9 +50,7 @@ The IoT-Based Smart Walking Stick is an assistive device designed to improve the
 - HTTPClient Library
 - ArduinoJson Library
 
----
-
-## 🔄 Working Principle
+##  Working Principle
 1. The ultrasonic sensor continuously measures the distance to nearby obstacles.
 2. If an obstacle is detected within a predefined range, the buzzer and vibration motor alert the user.
 3. The water sensor detects puddles or wet surfaces and provides an immediate warning.
@@ -66,18 +58,14 @@ The IoT-Based Smart Walking Stick is an assistive device designed to improve the
 5. The location is transmitted via Wi-Fi or GSM to family members or caregivers.
 6. The system runs on a rechargeable battery, making it portable and convenient.
 
----
-
-## 📱 Applications
+##  Applications
 - Assistance for visually impaired individuals
 - Elderly safety
 - Outdoor navigation
 - Emergency tracking
 - Smart healthcare devices
 
----
-
-## 🚀 Future Enhancements
+## Future Enhancements
 - AI-based object recognition using ESP32-CAM
 - Voice navigation assistance
 - Fall detection
@@ -85,9 +73,7 @@ The IoT-Based Smart Walking Stick is an assistive device designed to improve the
 - Health monitoring sensors
 - Mobile application for caregivers
 
----
-
-## ✅ Advantages
+## Advantages
 - Low-cost solution
 - Portable and lightweight
 - Easy to use
@@ -95,9 +81,7 @@ The IoT-Based Smart Walking Stick is an assistive device designed to improve the
 - Real-time emergency assistance
 - Rechargeable power supply
 
----
-
-## 👨‍💻 Authors
+##  Authors
 Developed as an IoT & Embedded Systems Prototype Project for academic and research purposes.
 
 ---
